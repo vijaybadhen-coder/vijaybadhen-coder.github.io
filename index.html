@@ -4,19 +4,56 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Guru Ravidas Bani</title>
+<title>Guru Ravidas Bani | गुरु रविदास जी की पवित्र वाणी</title>
 
-<meta name="google-adsense-account" content="ca-pub-5801207396042096">
+<!-- SEO -->
+<meta name="description" content="गुरु रविदास जी महाराज की पवित्र वाणी, शबद, अमृतवाणी और आध्यात्मिक शिक्षाओं को समर्पित डिजिटल मंच।">
 
-<meta name="description" content="Guru Ravidas Bani - गुरु रविदास जी महाराज की पवित्र वाणी, शबद और आध्यात्मिक शिक्षाओं को समर्पित डिजिटल मंच।">
-
+<meta name="robots" content="index, follow">
+<meta name="author" content="Guru Ravidas Bani">
 <meta name="theme-color" content="#100c06">
 
-<link rel="icon" href="/Jagat-Pita/icon-192.png">
+<link rel="canonical" href="https://vijaybadhen-coder.github.io/">
+
+<!-- Website Icon -->
+<link rel="icon" type="image/png" href="/Jagat-Pita/icon-192.png">
+<link rel="apple-touch-icon" href="/Jagat-Pita/icon-192.png">
+
+<!-- Social Media Preview -->
+<meta property="og:title" content="Guru Ravidas Bani">
+<meta property="og:description" content="॥ धन गुरु रविदास जी ॥ पवित्र वाणी, शबद और आध्यात्मिक शिक्षाएं।">
+<meta property="og:image" content="https://vijaybadhen-coder.github.io/Jagat-Pita/guru.jpg">
+<meta property="og:url" content="https://vijaybadhen-coder.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Guru Ravidas Bani">
+<meta property="og:locale" content="hi_IN">
+
+<!-- Twitter Preview -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Guru Ravidas Bani">
+<meta name="twitter:description" content="गुरु रविदास जी महाराज की पवित्र वाणी।">
+<meta name="twitter:image" content="https://vijaybadhen-coder.github.io/Jagat-Pita/guru.jpg">
+
+<!-- Google Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Guru Ravidas Bani",
+  "alternateName": "गुरु रविदास बाणी",
+  "url": "https://vijaybadhen-coder.github.io/",
+  "description": "गुरु रविदास जी की पवित्र वाणी और आध्यात्मिक शिक्षाएं",
+  "inLanguage": "hi"
+}
+</script>
 
 <style>
 * {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -30,34 +67,57 @@ body {
 main {
   max-width: 700px;
   margin: auto;
-  padding: 50px 20px;
+  padding: 40px 20px;
 }
 
-img {
+.guru-image {
   width: 150px;
   max-width: 100%;
+  height: auto;
   border-radius: 50%;
   border: 3px solid #e8bd58;
+  box-shadow: 0 0 25px #e8bd5833;
+}
+
+h1 {
+  font-size: clamp(30px, 6vw, 44px);
+  margin: 25px 0;
+}
+
+h2 {
+  font-size: 25px;
+  line-height: 1.5;
 }
 
 p {
-  line-height: 1.8;
+  font-size: 17px;
+  line-height: 1.9;
 }
 
 .btn {
   display: block;
-  background: linear-gradient(135deg,#ffd875,#c99a35);
+  background: #e8bd58;
   color: #111;
-  padding: 16px;
-  margin: 20px auto;
-  width: 100%;
-  max-width: 280px;
+  padding: 17px;
+  margin: 25px auto;
+  max-width: 320px;
   border-radius: 30px;
   text-decoration: none;
   font-weight: bold;
-  font-size: 16px;
-  border: none;
+  font-size: 17px;
   cursor: pointer;
+  border: none;
+  width: 100%;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: #ffd779;
+}
+
+.btn:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
 }
 
 .share-btn {
@@ -66,23 +126,42 @@ p {
   border: 1px solid #e8bd58;
 }
 
-footer {
-  padding: 25px;
-  color: #c8b68e;
-  border-top: 1px solid #473719;
-}
-
-footer a {
-  color: #e8bd58;
-  text-decoration: none;
-  margin: 8px;
-  display: inline-block;
+.share-btn:hover {
+  background: #e8bd5820;
 }
 
 section {
   margin-top: 40px;
+  padding: 20px;
+  border: 1px solid #e8bd5830;
+  border-radius: 18px;
+  background: #ffffff04;
 }
 
+footer {
+  padding: 30px 20px;
+  color: #c8b68e;
+  border-top: 1px solid #e8bd5830;
+  font-size: 14px;
+}
+
+footer p {
+  font-size: 14px;
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 30px 18px;
+  }
+
+  section {
+    padding: 15px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+}
 </style>
 </head>
 
@@ -90,8 +169,12 @@ section {
 
 <main>
 
-<img src="/Jagat-Pita/guru.jpg"
-alt="Guru Ravidas Ji">
+<img
+  class="guru-image"
+  src="/Jagat-Pita/guru.jpg"
+  alt="गुरु रविदास जी महाराज"
+  fetchpriority="high"
+>
 
 <h1>Guru Ravidas Bani</h1>
 
@@ -107,86 +190,79 @@ alt="Guru Ravidas Ji">
 Open &amp; Install App
 </a>
 
-<button class="btn share-btn"
-onclick="shareApp()">
-Share App
+<button class="btn share-btn" onclick="shareWebsite()">
+Share Website
 </button>
 
-<section id="about">
+<p id="share-status" role="status"></p>
 
+<section>
 <h2>About Us</h2>
 
 <p>
 हमारा उद्देश्य गुरु रविदास जी की शिक्षाओं,
-समानता, प्रेम और मानवता का संदेश फैलाना है।
+समानता, प्रेम, भाईचारे और मानवता का
+संदेश जन-जन तक पहुंचाना है।
 </p>
-
 </section>
 
 <section>
-
-<h2>App Features</h2>
+<h2>हमारा उद्देश्य</h2>
 
 <p>
-पवित्र वाणी और शबद<br>
-आध्यात्मिक विचार<br>
-धार्मिक गैलरी<br>
-मोबाइल ऐप इंस्टॉलेशन<br>
-आसान ऐप शेयरिंग
+गुरु रविदास जी महाराज की पवित्र वाणी
+और आध्यात्मिक शिक्षाओं को डिजिटल माध्यम
+से लोगों तक पहुंचाना।
 </p>
-
 </section>
 
 <section>
-
-<h2>How to Install</h2>
+<h2>ऐप कैसे इंस्टॉल करें?</h2>
 
 <p>
-Open &amp; Install App बटन दबाएँ।
-इसके बाद वेबसाइट पर Install App
-विकल्प चुनकर अपने मोबाइल में ऐप
-मुफ्त इंस्टॉल करें।
+Open &amp; Install App बटन दबाएं।
+इसके बाद अपने ब्राउज़र के मेनू में
+Install App या Add to Home Screen
+का विकल्प उपलब्ध होने पर उसे चुनें।
 </p>
 
+<a class="btn" href="/Jagat-Pita/">
+Open Guru Ravidas Bani
+</a>
 </section>
 
 </main>
 
 <footer>
-
-<p>॥ जय गुरु रविदास जी ॥</p>
-
-<a href="/">Home</a>
-
-<a href="#about">About Us</a>
-
-<a href="/privacy.html">Privacy Policy</a>
-
-<a href="/Jagat-Pita/">Open App</a>
-
-<p>Guru Ravidas Bani</p>
-
+<p>॥ धन गुरु रविदास जी ॥</p>
+<p>&copy; <span id="year"></span> Guru Ravidas Bani</p>
+<p>All Rights Reserved.</p>
 </footer>
 
 <script>
-async function shareApp() {
-  const url =
-    "https://vijaybadhen-coder.github.io/Jagat-Pita/";
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+async function shareWebsite() {
+  const url = "https://vijaybadhen-coder.github.io/";
+  const status = document.getElementById("share-status");
 
   try {
     if (navigator.share) {
       await navigator.share({
         title: "Guru Ravidas Bani",
-        text: "जय गुरु रविदास जी। मुफ्त ऐप इंस्टॉल करें।",
+        text: "॥ धन गुरु रविदास जी ॥",
         url: url
       });
-    } else {
+    } else if (navigator.clipboard) {
       await navigator.clipboard.writeText(url);
-      alert("App link copied successfully!");
+      status.textContent = "Website link copied!";
+    } else {
+      status.textContent = url;
     }
   } catch (error) {
     if (error.name !== "AbortError") {
-      prompt("Copy App Link", url);
+      status.textContent = url;
     }
   }
 }
