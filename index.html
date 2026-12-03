@@ -1,11 +1,24 @@
-
 <!DOCTYPE html>
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>Guru Ravidas Bani</title>
+
+<meta name="google-adsense-account" content="ca-pub-5801207396042096">
+
+<meta name="description" content="Guru Ravidas Bani - गुरु रविदास जी महाराज की पवित्र वाणी, शबद और आध्यात्मिक शिक्षाओं को समर्पित डिजिटल मंच।">
+
+<meta name="theme-color" content="#100c06">
+
+<link rel="icon" href="/Jagat-Pita/icon-192.png">
+
 <style>
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   background: #100c06;
@@ -13,57 +26,171 @@ body {
   font-family: Arial, sans-serif;
   text-align: center;
 }
+
 main {
   max-width: 700px;
   margin: auto;
   padding: 50px 20px;
 }
+
 img {
   width: 150px;
+  max-width: 100%;
   border-radius: 50%;
   border: 3px solid #e8bd58;
 }
+
 p {
   line-height: 1.8;
 }
+
 .btn {
   display: block;
-  background: #e8bd58;
+  background: linear-gradient(135deg,#ffd875,#c99a35);
   color: #111;
   padding: 16px;
-  margin: 25px auto;
+  margin: 20px auto;
+  width: 100%;
   max-width: 280px;
   border-radius: 30px;
   text-decoration: none;
   font-weight: bold;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
 }
+
+.share-btn {
+  background: transparent;
+  color: #e8bd58;
+  border: 1px solid #e8bd58;
+}
+
 footer {
   padding: 25px;
   color: #c8b68e;
+  border-top: 1px solid #473719;
 }
+
+footer a {
+  color: #e8bd58;
+  text-decoration: none;
+  margin: 8px;
+  display: inline-block;
+}
+
+section {
+  margin-top: 40px;
+}
+
 </style>
 </head>
+
 <body>
+
 <main>
-<img src="/Jagat-Pita/guru.jpg" alt="Guru Ravidas Ji">
+
+<img src="/Jagat-Pita/guru.jpg"
+alt="Guru Ravidas Ji">
+
 <h1>Guru Ravidas Bani</h1>
+
 <h2>॥ धन गुरु रविदास जी ॥</h2>
+
 <p>
 गुरु रविदास जी महाराज की पवित्र वाणी,
 शबद और आध्यात्मिक विचारों को समर्पित
 एक डिजिटल मंच।
 </p>
+
 <a class="btn" href="/Jagat-Pita/">
 Open &amp; Install App
 </a>
+
+<button class="btn share-btn"
+onclick="shareApp()">
+Share App
+</button>
+
+<section id="about">
+
 <h2>About Us</h2>
+
 <p>
 हमारा उद्देश्य गुरु रविदास जी की शिक्षाओं,
 समानता, प्रेम और मानवता का संदेश फैलाना है।
 </p>
+
+</section>
+
+<section>
+
+<h2>App Features</h2>
+
+<p>
+पवित्र वाणी और शबद<br>
+आध्यात्मिक विचार<br>
+धार्मिक गैलरी<br>
+मोबाइल ऐप इंस्टॉलेशन<br>
+आसान ऐप शेयरिंग
+</p>
+
+</section>
+
+<section>
+
+<h2>How to Install</h2>
+
+<p>
+Open &amp; Install App बटन दबाएँ।
+इसके बाद वेबसाइट पर Install App
+विकल्प चुनकर अपने मोबाइल में ऐप
+मुफ्त इंस्टॉल करें।
+</p>
+
+</section>
+
 </main>
+
 <footer>
-Guru Ravidas Bani
+
+<p>॥ जय गुरु रविदास जी ॥</p>
+
+<a href="/">Home</a>
+
+<a href="#about">About Us</a>
+
+<a href="/privacy.html">Privacy Policy</a>
+
+<a href="/Jagat-Pita/">Open App</a>
+
+<p>Guru Ravidas Bani</p>
+
 </footer>
+
+<script>
+async function shareApp() {
+  const url =
+    "https://vijaybadhen-coder.github.io/Jagat-Pita/";
+
+  try {
+    if (navigator.share) {
+      await navigator.share({
+        title: "Guru Ravidas Bani",
+        text: "जय गुरु रविदास जी। मुफ्त ऐप इंस्टॉल करें।",
+        url: url
+      });
+    } else {
+      await navigator.clipboard.writeText(url);
+      alert("App link copied successfully!");
+    }
+  } catch (error) {
+    if (error.name !== "AbortError") {
+      prompt("Copy App Link", url);
+    }
+  }
+}
+</script>
+
 </body>
 </html>
